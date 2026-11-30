@@ -21,13 +21,13 @@
         "dayjs": "^1.11.23",
         "embla-carousel-auto-scroll": "^8.6.0",
         "embla-carousel-react": "^8.6.0",
-        "lucide-react": "^1.73.0",
+        "lucide-react": "^1.78.0",
         "next": "^16.4.6",
         "radix-ui": "^1.8.1",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
         "sharp": "^0.35.5",
-        "tailwind-merge": "^3.7.0"
+        "tailwind-merge": "^3.7.1"
     },
     "devDependencies": {
         "@react-pdf/renderer": "^4.9.0",
